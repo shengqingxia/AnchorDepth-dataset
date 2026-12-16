@@ -31,7 +31,7 @@ Videos are categorized by their flight scenarios, indicated by the corresponding
 
 AnchorDepth exploits the geometric properties of stationary objects, referred to as geometric anchors, and drone motion to recover metric depth from relative depth predictions. By leveraging changes in the apparent sizes of anchors across successive observations, AnchorDepth enables fast and temporally consistent metric depth estimation without reconstructing the entire 3D scene.
 
-![AnchorDepth overview](assets/anchordepth_overview.png)
+![AnchorDepth overview](anchordepth_overview.png)
 
 ## Dataset Access
 
