@@ -15,7 +15,7 @@ The dataset contains real-world aerial videos collected across three representat
 
 - **Vertical Descent (D):** The drone descends vertically, capturing aerial views at progressively lower altitudes.
 
-![Representative flight scenarios](assets/flight_scenarios.png)
+![Representative flight scenarios](example.png)
 
 ## Dataset Organization
 
